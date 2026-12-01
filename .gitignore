@@ -2,3 +2,6 @@ data/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+models/
+.venv/
+logs/
